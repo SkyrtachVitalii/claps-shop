@@ -1,0 +1,936 @@
+@use "./_normalize.scss";
+@use "./_reset.scss";
+@use "./blocks/_main-block.scss";
+@use "./blocks/_shop.scss";
+@use "./blocks/_shop-cards.scss";
+
+:root {
+  --main_text: #ffffff;
+  --accent1: #e2ff51;
+  --accent2: #181921;
+  --accent3: #3b3450;
+  --accent4: #14141a;
+  --accent5: #1a1320;
+  --accent6: #2a2e0a;
+  --accent7: #303342;
+}
+
+.Box_box--BuJ.App_fixedButtonsContainer--Wu2 {
+  display: none;
+}
+
+.accent1 {
+  color: var(--accent1);
+}
+
+@property --gradient-angle {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 0deg;
+}
+
+@keyframes rotation {
+  0% {
+    --gradient-angle: 0deg;
+  }
+  100% {
+    --gradient-angle: 360deg;
+  }
+}
+
+// @keyframes lightPulse {
+//   0% {
+//     opacity: 0.5;
+//   }
+//   50% {
+//     opacity: 0.1;
+//   }
+//   100% {
+//     opacity: 0.5;
+//   }
+// }
+
+@keyframes moveToTop {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.inserted-content {
+  font-family: "Sofia Sans", sans-serif;
+  // max-width: 1920px;
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  margin: 0 auto;
+  color: var(--main_text);
+  // padding: 0 16px 32px;
+  overflow-x: hidden;
+  background-image: -webkit-image-set(
+    url("/img/mainBg_1920_1x.webp") 1x,
+    url("/img/mainBg_1920_2x.webp") 2x,
+    url("/img/mainBg_1920_3x.webp") 3x
+  );
+  background-image: image-set(
+    url("/img/mainBg_1920_1x.webp") 1x,
+    url("/img/mainBg_1920_2x.webp") 2x,
+    url("/img/mainBg_1920_3x.webp") 3x
+  );
+  background-position: center center;
+  background-size: 100% 100%;
+}
+
+.howToPart {
+  padding: 2% 0 80px;
+  &__title {
+    font-size: clamp(32px, 6.6vw, 44px);
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  &__cards {
+    width: 100%;
+  }
+}
+
+.howToPartCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  &__card {
+    align-self: stretch;
+    width: 32%;
+    // max-width: 368px;
+    text-align: center;
+    position: relative;
+    border-radius: 20px;
+    background: repeating-conic-gradient(
+      from var(--gradient-angle),
+      transparent 0%,
+      transparent 15%,
+      var(--accent1) 25%,
+      transparent 35%,
+      transparent 50%
+    );
+    animation: rotation 8s linear infinite;
+    &:nth-child(4) .howToPartCards__cardItem {
+      font-size: clamp(12px, 2.2vw, 28px);
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      width: calc(100% - 2px);
+      height: calc(100% - 2px);
+      background: var(--accent2);
+      top: 50%;
+      left: 50%;
+      translate: -50% -50%;
+      border-radius: 20px;
+    }
+  }
+  &__cardContent {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 13% 12px;
+    border-radius: 20px;
+    z-index: 1;
+    background: #181921;
+    background: linear-gradient(
+      160deg,
+      rgba(24, 25, 33, 0.2) 0%,
+      rgba(59, 52, 80, 0.2) 13%,
+      rgba(255, 255, 255, 0.1) 22%,
+      rgba(59, 52, 80, 0.2) 34%,
+      rgba(59, 52, 80, 0.2) 83%,
+      rgba(255, 255, 255, 0.1) 90%,
+      rgba(24, 25, 33, 0.2) 100%
+    );
+    -webkit-box-shadow: inset 0px 0px 16px 0px rgba(255, 255, 255, 0.2);
+    -moz-box-shadow: inset 0px 0px 16px 0px rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0px 0px 16px 0px rgba(255, 255, 255, 0.2);
+  }
+  &__cardTitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  &__cardImgBox {
+    width: 40px;
+    height: 40px;
+    background-color: var(--accent1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  &__cardImg {
+    width: 24px;
+    height: 24px;
+  }
+  &__cardTitleText {
+    display: inline-block;
+    margin-left: 16px;
+    font-size: clamp(16px, 2.2vw, 24px);
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  &__cardItem {
+    font-size: clamp(16px, 2.3vw, 32px);
+    font-weight: 900;
+    padding: 2px 0;
+    text-transform: uppercase;
+  }
+}
+
+.subBanner {
+  width: 100%;
+  padding-bottom: 80px;
+  &__img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+$table-border-color: #3b3450; // Колір внутрішніх кордонів комірок
+$table-background-color: #181921;
+$outer-yellow-border-color: #e2ff51; // Зовнішній жовтий кордон
+$inner-gray-border-color: #3b3450; // Внутрішній сірий кордон
+$border-thickness: 2px;
+$outer-border-thickness: 2px;
+$outer-border-thickness-mobile: 1px;
+$inner-outer-border-thickness: 2px; // Товщина внутрішнього зовнішнього бордеру
+$border-radius-main: 20px;
+$border-radius-offset-1: 18px; // Для першого зовнішнього бордеру
+$border-radius-offset-2: 16px; // Для другого зовнішнього бордеру
+
+.customTable {
+  width: 100%;
+  max-width: 754px;
+  margin: 0 auto;
+  border-spacing: 0;
+  border-radius: $border-radius-main;
+  position: relative;
+  background: $table-background-color;
+  overflow: hidden;
+  -webkit-box-shadow: 0px 0px 20px 8px rgba(226, 255, 81, 0.5);
+  box-shadow: 0px 0px 20px 8px rgba(226, 255, 81, 0.5); // Додаємо тінь для кращого вигляду
+
+  &__bgImg {
+    position: absolute;
+    z-index: 0; // Задній план
+    &--top {
+      max-width: 1068px;
+      width: 130%;
+      height: auto;
+      top: -480px;
+      left: 50%;
+      translate: -50% 0;
+      opacity: 0;
+      transform: translateY(200px);
+      transition: opacity 3s ease, transform 3s ease;
+      pointer-events: none; // щоб не взаємодіяти з елементом до появи
+    }
+    // &--topLight {
+    //   max-width: 1028px;
+    //   width: 120%;
+    //   height: auto;
+    //   top: -454px;
+    //   left: 50%;
+    //   translate: -50% 0;
+    //   opacity: 0.8;
+    //   animation: lightPulse 4s infinite;
+    // }
+    &--left {
+      max-width: 650px;
+      width: 86%;
+      left: -400px;
+      bottom: -3%;
+      transform: scaleX(-1);
+    }
+    &--right {
+      max-width: 650px;
+      width: 86%;
+      right: -400px;
+      bottom: -3%;
+    }
+    &--bottom {
+      max-width: 1100px;
+      left: 50%;
+      translate: -50% 0;
+      bottom: -60px;
+      z-index: -1; // Щоб зображення було позаду всього
+    }
+    &--animated {
+      // display: block;
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+      // animation: moveToTop 4s ease-out forwards;
+    }
+  }
+
+  // Зовнішній жовтий кордон (зовнішній з двох)
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: $outer-border-thickness solid $outer-yellow-border-color; // Жовтий
+    border-radius: $border-radius-main;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  // Внутрішній сірий кордон (між жовтим і вмістом)
+  &::after {
+    content: "";
+    position: absolute;
+    // Відступаємо на товщину зовнішнього кордону
+    top: $outer-border-thickness;
+    left: $outer-border-thickness;
+    right: $outer-border-thickness;
+    bottom: $outer-border-thickness;
+    border: $inner-outer-border-thickness solid $inner-gray-border-color; // Сірий
+    border-radius: $border-radius-offset-1; // Менший радіус для внутрішнього бордеру
+    pointer-events: none;
+    z-index: 1; // Той самий z-index, але порядок у коді має значення
+  }
+
+  &__container {
+    margin-top: 380px;
+    padding-bottom: 140px;
+    position: relative;
+  }
+  &__box {
+    width: 100%;
+    max-width: 754px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  & td {
+    padding: 30px 6px;
+    font-size: 24px;
+    border-bottom: $border-thickness solid $table-border-color;
+    border-right: $border-thickness solid $table-border-color;
+    background: transparent;
+    text-align: center;
+
+    & > div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      & > img {
+        margin-right: 8px;
+      }
+      & > span {
+        display: inline-block;
+        margin-top: 2px;
+      }
+    }
+  }
+
+  & th {
+    font-size: 24px;
+    color: var(--accent1);
+    height: 82px;
+    padding: 12px 26px;
+    border-bottom: $border-thickness solid $table-border-color;
+    border-right: $border-thickness solid $table-border-color;
+    background: transparent;
+  }
+
+  // Прибираємо зайві кордони для останніх комірок у рядку та колонці
+  & th:last-child,
+  & td:last-child {
+    border-right: none;
+  }
+
+  & tbody {
+    & > tr:last-child {
+      td {
+        border-bottom: none;
+      }
+    }
+  }
+
+  /* Заокруглення кутів */
+  & thead > tr {
+    & > th:first-child {
+      // Тут радіус має бути ще меншим, враховуючи два зовнішні бордери
+      border-top-left-radius: $border-radius-offset-2;
+    }
+
+    & > th:last-child {
+      border-top-right-radius: $border-radius-offset-2;
+    }
+  }
+
+  & tbody > tr:last-child {
+    td:last-child {
+      border-bottom-right-radius: $border-radius-offset-2;
+    }
+    td:first-child {
+      border-bottom-left-radius: $border-radius-offset-2;
+    }
+  }
+}
+
+.accordion {
+  position: relative;
+  width: 100%;
+  margin-top: 240px;
+  border-radius: 10px;
+  background: repeating-conic-gradient(
+    from var(--gradient-angle),
+    transparent 0%,
+    transparent 15%,
+    var(--accent1) 25%,
+    transparent 35%,
+    transparent 50%
+  );
+  animation: rotation 8s linear infinite;
+
+  &::after {
+    content: "";
+    position: absolute;
+    width: calc(100% - 4px);
+    height: calc(100% - 4px);
+    background: var(--accent2);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    border-radius: 10px;
+  }
+  &__topBack {
+    width: auto;
+    height: 240px;
+    position: absolute;
+    top: -198px;
+    right: -50px;
+    scale: 0.8;
+    opacity: 0.6;
+    transition: all 0.5s;
+    &--opened {
+      top: -170px;
+      right: 0;
+      scale: 1;
+      opacity: 1;
+    }
+  }
+  &__topBackImg {
+    width: 100%;
+    height: 100%;
+    transform-origin: top right;
+  }
+  &__wrapper {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(
+      165deg,
+      rgba(24, 25, 33, 0.2) 0%,
+      rgba(59, 52, 80, 0.2) 9%,
+      rgba(255, 255, 255, 0.1) 17%,
+      rgba(59, 52, 80, 0.2) 26%,
+      rgba(59, 52, 80, 0.2) 88%,
+      rgba(255, 255, 255, 0.1) 94%,
+      rgba(24, 25, 33, 0.2) 100%
+    );
+    box-shadow: inset 0px 0px 12px 0px rgba(255, 255, 255, 0.16);
+  }
+  &__content {
+    position: relative;
+    z-index: 1;
+    border-radius: 10px;
+    padding: 24px 76px;
+  }
+  &__btn {
+    font-size: clamp(20px, 4vw, 24px);
+    font-weight: 900;
+    cursor: pointer;
+    padding: 0 20px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: 0.8s;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__btnImg {
+    position: relative;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--accent1);
+  }
+  &__panel {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    &--opened {
+      opacity: 1;
+    }
+  }
+  &__panelImg {
+    width: 220px;
+    height: auto;
+    display: none;
+    margin: 0 auto;
+  }
+  &__panelTitle {
+    font-size: clamp(16px, 2.2vw, 24px);
+    font-weight: 900;
+    margin-bottom: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    line-height: normal;
+    &--forParagraph {
+      font-weight: 800;
+      margin-bottom: 0;
+      margin-top: 24px;
+      text-align: left;
+    }
+    &--forList {
+      font-weight: 800;
+      margin-bottom: 24px;
+      margin-top: 24px;
+      text-align: left;
+    }
+  }
+  &__panelText {
+    font-size: clamp(16px, 1.8vw, 24px);
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  &__list {
+    & li {
+      font-size: clamp(16px, 2vw, 24px);
+      margin-bottom: 24px;
+      line-height: 1.2;
+      list-style: none;
+      padding-left: 24px; // Відступ для тексту
+      position: relative;
+      &::before {
+        content: "🟢";
+        position: absolute;
+        left: 0;
+        top: 8px;
+        font-size: 10px;
+      }
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    &--lamped {
+      margin-top: 24px;
+      & li {
+        &::before {
+          content: "💡";
+          font-size: 14px;
+          left: -3px;
+        }
+      }
+    }
+  }
+  &__panelBottom {
+    margin-top: 32px;
+  }
+  &__panelBottomTitle {
+    font-size: clamp(24px, 2.2vw, 32px);
+    font-weight: 800;
+    text-align: center;
+    margin: 16px 0;
+    padding: 8px 0;
+    text-transform: uppercase;
+  }
+  &__panelBottomSubTitle {
+    font-size: clamp(24px, 2.2vw, 32px);
+    font-weight: 800;
+    text-align: center;
+    margin: 16px 0;
+    padding: 8px 0;
+  }
+  &__panelBottomText {
+    font-size: clamp(16px, 2vw, 24px);
+    margin-bottom: 24px;
+    line-height: normal;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .howToPartCards {
+    &__cardImgBox {
+      width: 60px;
+      height: 60px;
+    }
+    &__cardImg {
+      width: 32px;
+      height: 32px;
+    }
+    &__cardTitleText {
+      font-size: clamp(24px, 3.3vw, 32px);
+    }
+    &__cardItem {
+      font-size: clamp(32px, 3.45vw, 36px);
+    }
+  }
+}
+
+@media (max-height: 780px) {
+  .inserted-content {
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .howToPartCards {
+    &__card {
+      width: 31%;
+    }
+  }
+  .accordion {
+    margin-top: 170px;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .accordion {
+    &__panelBottom {
+      margin-top: 24px;
+    }
+    &__panelTitle {
+      margin-bottom: 16px;
+      &--forParagraph {
+        margin-top: 16px;
+      }
+      &--forList {
+        margin-top: 16px;
+      }
+    }
+    &__panelText {
+      margin-bottom: 16px;
+    }
+    &__list {
+      & li {
+        margin-bottom: 16px;
+      }
+      &--lamped {
+        margin-top: 16px;
+      }
+    }
+    &__panelBottomText {
+      margin-bottom: 16px;
+      line-height: normal;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .accordion {
+    &__content {
+      padding: 16px 24px;
+    }
+    &__btn {
+      padding: 0;
+    }
+    &__list {
+      & li {
+        &::before {
+          top: 4px;
+        }
+      }
+      &--lamped {
+        & li {
+          &::before {
+            left: -3px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .customTable {
+    -webkit-box-shadow: 0px 0px 16px 8px rgba(226, 255, 81, 0.5);
+    box-shadow: 0px 0px 16px 8px rgba(226, 255, 81, 0.5); // Додаємо тінь для кращого вигляду
+    &__bgImg {
+      &--top {
+        top: -59vw;
+        width: 130%;
+      }
+      // &--topLight {
+      //   top: -58vw;
+      // }
+      &--left {
+        display: none;
+      }
+      &--right {
+        display: none;
+      }
+      &--bottom {
+        max-width: 800px;
+        width: 100%;
+      }
+    }
+
+    // Зовнішній жовтий кордон (зовнішній з двох)
+    &::before {
+      border: 1px solid $outer-yellow-border-color; // Жовтий
+    }
+
+    // Внутрішній сірий кордон (між жовтим і вмістом)
+    &::after {
+      top: $outer-border-thickness-mobile;
+      left: $outer-border-thickness-mobile;
+      right: $outer-border-thickness-mobile;
+      bottom: $outer-border-thickness-mobile;
+    }
+
+    &__container {
+      margin-top: 45vw;
+      padding-bottom: 72px;
+      position: relative;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .howToPartCards {
+    &__card {
+      width: 48%;
+    }
+    &__cardContent {
+      padding: 24px 16px;
+    }
+    &__cardTitle {
+      margin-bottom: 16px;
+    }
+    &__cardTitleText {
+      margin-left: 12px;
+      font-size: clamp(16px, 2.8vw, 24px);
+    }
+    &__cardItem {
+      font-size: clamp(16px, 3vw, 32px);
+    }
+  }
+  .accordion {
+    // &__topBack {
+    //   width: 100%;
+    //   position: absolute;
+    //   top: -190px;
+    //   right: -76px;
+    //   &--opened {
+    //     width: 120%;
+    //     top: -170px;
+    //     right: -30px;
+    //   }
+    // }
+    &__list {
+      & li {
+        padding-left: 20px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 576px) and (orientation: portrait) {
+  .inserted-content {
+    height: 100%;
+    background-image: -webkit-image-set(
+      url("/img/mainBg_576_1x.webp") 1x,
+      url("/img/mainBg_576_2x.webp") 2x,
+      url("/img/mainBg_576_3x.webp") 3x
+    );
+    background-image: image-set(
+      url("/img/mainBg_576_1x.webp") 1x,
+      url("/img/mainBg_576_2x.webp") 2x,
+      url("/img/mainBg_576_3x.webp") 3x
+    );
+  }
+  .howToPart {
+    padding: 2% 0 32px;
+    &__title {
+      margin-bottom: 24px;
+    }
+    &__cards {
+      width: 100%;
+    }
+  }
+  .howToPartCards {
+    gap: 16px;
+    &__card {
+      width: 47%;
+      border-radius: 12px;
+      &::after {
+        border-radius: 12px;
+      }
+    }
+    &__cardContent {
+      padding: 24px 12px;
+      border-radius: 12px;
+    }
+    &__cardTitle {
+      margin-bottom: 8px;
+    }
+    &__cardTitleText {
+      margin-left: 8px;
+      font-size: clamp(16px, 2.8vw, 24px);
+    }
+    &__cardItem {
+      font-size: clamp(16px, 3vw, 32px);
+      line-height: 1;
+    }
+  }
+  .customTable {
+    &__container {
+      margin-top: 49vw;
+      padding-bottom: 72px;
+      position: relative;
+    }
+    &__bgImg {
+      &--top {
+        top: -46vw;
+        width: 100%;
+      }
+      // &--topLight {
+      //   top: -55vw;
+      // }
+      &--bottom {
+        bottom: -40px;
+      }
+    }
+    & td {
+      font-size: clamp(18px, 2.8vw, 24px);
+      padding: 15px 10px;
+    }
+    & th {
+      font-size: clamp(18px, 2.8vw, 24px);
+      padding: 25px 16px;
+    }
+  }
+  .accordion {
+    &__btn {
+      font-size: 20px;
+    }
+  }
+  .subBanner {
+    padding-bottom: 32px;
+  }
+}
+
+@media screen and (max-width: 400px) and (orientation: portrait) {
+  .howToPartCards {
+    &__card {
+      width: 46%;
+    }
+    &__cardContent {
+      padding: 24px 10px;
+    }
+    &__cardImgBox {
+      width: 28px;
+      height: 28px;
+    }
+    &__cardImg {
+      width: 18px;
+      height: 18px;
+    }
+    &__cardTitleText {
+      margin-left: 8px;
+      font-size: clamp(14px, 2.8vw, 24px);
+    }
+    &__cardItem {
+      font-size: clamp(16px, 3vw, 32px);
+      line-height: 1;
+    }
+  }
+  .accordion {
+    margin-top: 152px;
+    &__topBack {
+      right: -45px;
+      scale: 0.8;
+      opacity: 0.6;
+      &--opened {
+        right: 0;
+        scale: 1;
+        opacity: 1;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 390px) and (orientation: portrait) {
+  .howToPartCards {
+    &__card {
+      width: 46%;
+    }
+    &__cardContent {
+      padding: 24px 10px;
+    }
+    &__cardImgBox {
+      width: 28px;
+      height: 28px;
+    }
+    &__cardImg {
+      width: 18px;
+      height: 18px;
+    }
+    &__cardTitleText {
+      margin-left: 8px;
+    }
+    &__cardItem {
+      font-size: clamp(15px, 3vw, 32px);
+      line-height: 1;
+    }
+  }
+  .accordion {
+    margin-top: 138px;
+    &__topBack {
+      height: auto;
+      top: -120px;
+      right: -24px;
+      scale: 0.8;
+      opacity: 0.6;
+      &--opened {
+        right: 4px;
+        top: -106px;
+        scale: 1;
+        opacity: 1;
+      }
+    }
+  }
+  .subBanner {
+    padding-bottom: 0;
+  }
+}

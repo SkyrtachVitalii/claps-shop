@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Claps - Shop</title>
+  </head>
+  <!-- <body style="background-color: var(--accent4)"> -->
+  <body>
+    <!-- <div style="height: 200vh;"></div> -->
+    <!-- style="background-color: var(--accent4);" -->
+    <section class="inserted-content" id="inserted-content">
+      <div class="main-block">
+        <div class="main-block__wrapper">
+          <div class="shop">
+            <div class="shop__logoBlock">
+              <img class="shop__logoImg" src="/img/logo.svg" alt="Shop logo" />
+            </div>
+            <div class="shop__actions shop__actions--top">
+              <div class="shop__actionsTitle">Your Gift Pack</div>
+            </div>
+            <div class="shop__cards">
+              <picture>
+                <source
+                  media="(max-width: 576px)"
+                  srcset="
+                    /img/decorImg_1_desktop_1x.webp 1x,
+                    /img/decorImg_1_desktop_2x.webp 2x
+                  "
+                  type="image/webp"
+                />
+                <source
+                  media="(min-width: 576px)"
+                  srcset="
+                    /img/decorImg_1_desktop_1x.webp 1x,
+                    /img/decorImg_1_desktop_2x.webp 2x
+                  "
+                  type="image/webp"
+                />
+                <img
+                  src="/img/decorImg_1_desktop_1x.webp"
+                  alt=""
+                  class="shop__decorImg shop__decorImg--left"
+                />
+              </picture>
+              <picture>
+                <source
+                  media="(max-width: 576px)"
+                  srcset="
+                    /img/decorImg_2_mobile_1x.webp 1x,
+                    /img/decorImg_2_mobile_2x.webp 2x
+                  "
+                  type="image/webp"
+                />
+                <source
+                  media="(min-width: 576px)"
+                  srcset="
+                    /img/decorImg_2_desktop_1x.webp 1x,
+                    /img/decorImg_2_desktop_2x.webp 2x
+                  "
+                  type="image/webp"
+                />
+                <img
+                  src="/img/decorImg_2_desktop_1x.webp"
+                  alt=""
+                  class="shop__decorImg shop__decorImg--right"
+                />
+              </picture>
+              <div class="shop-cards">
+                <div class="shop-cards__card">
+                  <picture>
+                    <source
+                      media="(max-width: 576px)"
+                      srcset="
+                        /img/goods_1_mobile_1x.webp 1x,
+                        /img/goods_1_mobile_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <source
+                      media="(min-width: 576px)"
+                      srcset="
+                        /img/goods_1_desktop_1x.webp 1x,
+                        /img/goods_1_desktop_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="/img/goods_1_desktop_1x.webp"
+                      alt=""
+                      class="shop-cards__cardImg"
+                    />
+                  </picture>
+                </div>
+                <div class="shop-cards__card">
+                  <picture>
+                    <source
+                      media="(max-width: 576px)"
+                      srcset="
+                        /img/goods_2_mobile_1x.webp 1x,
+                        /img/goods_2_mobile_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <source
+                      media="(min-width: 576px)"
+                      srcset="
+                        /img/goods_2_desktop_1x.webp 1x,
+                        /img/goods_2_desktop_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="/img/goods_2_desktop_1x.webp"
+                      alt=""
+                      class="shop-cards__cardImg"
+                    />
+                  </picture>
+                </div>
+                <div class="shop-cards__card">
+                  <picture>
+                    <source
+                      media="(max-width: 576px)"
+                      srcset="
+                        /img/goods_3_mobile_1x.webp 1x,
+                        /img/goods_3_mobile_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <source
+                      media="(min-width: 576px)"
+                      srcset="
+                        /img/goods_3_desktop_1x.webp 1x,
+                        /img/goods_3_desktop_2x.webp 2x
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="/img/goods_3_desktop_1x.webp"
+                      alt=""
+                      class="shop-cards__cardImg"
+                    />
+                  </picture>
+                </div>
+              </div>
+            </div>
+            <div class="shop__actions">
+              <div class="shop__actionsTitle">All items are unisex style</div>
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSeRhzvItqeIddU6iznd4-Ar2WeZ9SJGMnCfSOhn_pyYufJXxw/viewform?usp=preview"
+                class="shop__actionsBtn"
+                >order</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="howToPart">
+        <h2 class="howToPart__title">How to Participate</h2>
+        <div class="howToPart__cards">
+          <div class="howToPartCards">
+            <div class="howToPartCards__card">
+              <div class="howToPartCards__cardContent">
+                <div class="howToPartCards__cardTitle">
+                  <span class="howToPartCards__cardImgBox"
+                    ><img
+                      src="/img/how_to_participate_1.svg"
+                      alt=""
+                      class="howToPartCards__cardImg" /></span
+                  ><span class="howToPartCards__cardTitleText">Prize fund</span>
+                </div>
+                <div class="howToPartCards__cardItem">Mystery Box</div>
+              </div>
+            </div>
+            <div class="howToPartCards__card">
+              <div class="howToPartCards__cardContent">
+                <div class="howToPartCards__cardTitle">
+                  <span class="howToPartCards__cardImgBox">
+                    <img
+                      src="/img/how_to_participate_2.svg"
+                      alt=""
+                      class="howToPartCards__cardImg" /></span
+                  ><span class="howToPartCards__cardTitleText"
+                    >Qualification</span
+                  >
+                </div>
+                <div class="howToPartCards__cardItem">NO</div>
+              </div>
+            </div>
+            <div class="howToPartCards__card">
+              <div class="howToPartCards__cardContent">
+                <div class="howToPartCards__cardTitle">
+                  <span class="howToPartCards__cardImgBox">
+                    <img
+                      src="/img/how_to_participate_3.svg"
+                      alt=""
+                      class="howToPartCards__cardImg" /></span
+                  ><span class="howToPartCards__cardTitleText">Min bet</span>
+                </div>
+                <div class="howToPartCards__cardItem">€0.1</div>
+              </div>
+            </div>
+            <div class="howToPartCards__card">
+              <div class="howToPartCards__cardContent">
+                <div class="howToPartCards__cardTitle">
+                  <span class="howToPartCards__cardImgBox">
+                    <img
+                      src="/img/how_to_participate_4.svg"
+                      alt=""
+                      class="howToPartCards__cardImg" /></span
+                  ><span class="howToPartCards__cardTitleText">Mechanics</span>
+                </div>
+                <div class="howToPartCards__cardItem">tournament</div>
+              </div>
+            </div>
+            <div class="howToPartCards__card">
+              <div class="howToPartCards__cardContent">
+                <div class="howToPartCards__cardTitle">
+                  <span class="howToPartCards__cardImgBox">
+                    <img
+                      src="/img/how_to_participate_5.svg"
+                      alt=""
+                      class="howToPartCards__cardImg" /></span
+                  ><span class="howToPartCards__cardTitleText">Period</span>
+                </div>
+                <div class="howToPartCards__cardItem">15.08.25-18.08.25</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+      <!-- <div class="subBanner">
+        <picture>
+          <source
+            media="(max-width: 576px)"
+            srcset="
+              /img/subBanner_mobile_1x.webp 1x,
+              /img/subBanner_mobile_2x.webp 2x
+            "
+            type="image/webp"
+          />
+          <source
+            srcset="
+              /img/subBanner_desktop_1x.webp 1x,
+              /img/subBanner_desktop_2x.webp 2x
+            "
+            type="image/webp"
+          />
+          <img
+            src="/img/subBanner_desktop_1x.webp"
+            alt=""
+            class="accordion__topBackImg"
+          />
+        </picture>
+      </div> -->
+      <!-- <div class="customTable__container">
+        <div class="customTable__box">
+          <picture>
+            <source
+              srcset="/img/cup_light_1x.webp 1x, /img/cup_light_2x.webp 2x"
+              type="image/webp"
+            />
+            <img
+              class="customTable__bgImg customTable__bgImg--topLight"
+              src="/img/cup_light_1x.webp"
+              alt=""
+            />
+          </picture>
+          <picture>
+            <source
+              srcset="/img/tableCups_1x.webp 1x, /img/tableCups_2x.webp 2x"
+              type="image/webp"
+              media="(min-width: 577px)"
+            />
+            <source
+              srcset="
+                /img/tableCups_mobile_1x.webp 1x,
+                /img/tableCups_mobile_2x.webp 2x
+              "
+              type="image/webp"
+              media="(max-width: 576px)"
+            />
+            <img
+              class="customTable__bgImg customTable__bgImg--top"
+              src="/img/tableCups_mobile_1x.webp"
+              alt=""
+              id="customTableBgImgTop"
+            />
+          </picture>
+          <picture>
+            <source
+              srcset="/img/case_1x.webp 1x, /img/case_2x.webp 2x"
+              type="image/webp"
+            />
+            <img
+              class="customTable__bgImg customTable__bgImg--left"
+              src="/img/case_1x.webp"
+              alt=""
+            />
+          </picture>
+          <picture>
+            <source
+              srcset="/img/case_1x.webp 1x, /img/case_2x.webp 2x"
+              type="image/webp"
+            />
+            <img
+              class="customTable__bgImg customTable__bgImg--right"
+              src="/img/case_1x.webp"
+              alt=""
+            />
+          </picture>
+          <picture>
+            <source
+              srcset="
+                /img/bottomTableImgBg_1x.webp 1x,
+                /img/bottomTableImgBg_2x.webp 2x
+              "
+              type="image/webp"
+              media="(min-width: 801px)"
+            />
+            <source
+              srcset="
+                /img/bottomTableImgBg_mobile_1x.webp 1x,
+                /img/bottomTableImgBg_mobile_2x.webp 2x
+              "
+              type="image/webp"
+              media="(max-width: 800px)"
+            />
+            <img
+              class="customTable__bgImg customTable__bgImg--bottom"
+              src="/img/bottomTableImgBg_1x.webp"
+              alt=""
+            />
+          </picture>
+          <table class="customTable">
+            <thead class="customTable__head">
+              <tr>
+                <th>From place</th>
+                <th>To place</th>
+                <th>Prize, EUR</th>
+                <th>Free Spins</th>
+              </tr>
+            </thead>
+            <tbody class="customTable__body">
+              <tr>
+                <td>
+                  <div>
+                    <img src="/img/table_place_1.svg" alt="" /><span
+                      style="font-size: 32px"
+                      class="accent1"
+                      >1</span
+                    >
+                  </div>
+                </td>
+                <td>
+                  <div>
+                    <img src="/img/table_place_1.svg" alt="" /><span
+                      style="font-size: 32px"
+                      class="accent1"
+                      >1</span
+                    >
+                  </div>
+                </td>
+                <td>€ 1500</td>
+                <td>250</td>
+              </tr>
+              <tr>
+                <td>
+                  <div>
+                    <img src="/img/table_place_2.svg" alt="" /><span>2</span>
+                  </div>
+                </td>
+                <td>
+                  <div>
+                    <img src="/img/table_place_2.svg" alt="" /><span>2</span>
+                  </div>
+                </td>
+                <td>€ 1000</td>
+                <td>200</td>
+              </tr>
+              <tr>
+                <td>
+                  <div>
+                    <img src="/img/table_place_2.svg" alt="" /><span>3</span>
+                  </div>
+                </td>
+                <td>
+                  <div>
+                    <img src="/img/table_place_2.svg" alt="" /><span>3</span>
+                  </div>
+                </td>
+                <td>€ 500</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>5</td>
+                <td>€ 250</td>
+                <td>100</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>10</td>
+                <td>€ 200</td>
+                <td>40</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>15</td>
+                <td>€ 100</td>
+                <td>30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div> -->
+      <!-- <div class="accordion">
+        <div class="accordion__topBack">
+          <picture>
+            <source
+              media="(max-width: 576px)"
+              srcset="/img/bar_mobile_1x.webp 1x, /img/bar_mobile_2x.webp 2x"
+              type="image/webp"
+            />
+            <source
+              srcset="/img/bar_desktop_1x.webp 1x, /img/bar_desktop_2x.webp 2x"
+              type="image/webp"
+            />
+
+            <img
+              src="/img/bar_desktop_1x.webp"
+              alt=""
+              class="accordion__topBackImg"
+            />
+          </picture>
+        </div>
+        <div class="accordion__wrapper">
+          <div class="accordion__content">
+            <button class="accordion__btn" onclick="toggleAccordion(this)">
+              terms & conditions
+              <div class="accordion__btnImg">
+                <img class="accordion__img" src="/img/btnImg__1.svg" alt="" />
+              </div>
+            </button>
+            <div class="accordion__panel">
+              <div class="accordion__panelBottom">
+                <ul class="accordion__list">
+                  <li>
+                    From
+                    <b>15.08.2025 08:00 UTC to 18.08.2025 9:59 UTC</b>.
+                  </li>
+                  <li>Qualification: <b>NO</b>.</li>
+                  <li>
+                    <b>The minimum bet is €0.1.</b>
+                  </li>
+                </ul>
+                <h4 class="accordion__panelBottomSubTitle">
+                  Mystery Box Prizes
+                </h4>
+                <p class="accordion__panelBottomText">
+                  At the end of the Tournament, players ranked in winning
+                  positions on the leaderboard will each receive a
+                  <strong>Mystery Box</strong>
+                  prize.
+                </p>
+                <p class="accordion__panelBottomText">
+                  The content of each Mystery Box will only be revealed once the
+                  Tournament ends.
+                </p>
+                <h4 class="accordion__panelBottomTitle">
+                  Mystery Box prizes may include:
+                </h4>
+                <ul class="accordion__list">
+                  <li>
+                    <strong>Cash prizes</strong> (real money, no wagering
+                    requirements)
+                  </li>
+                  <li>
+                    <strong>Free spins</strong> (no wagering requirements)
+                  </li>
+                  <li>
+                    The prize pool and the minimum bet for this campaign are set
+                    in EUR and might be subject to currency conversion
+                    fluctuations.
+                  </li>
+                  <li>
+                    <strong>Win criteria</strong>: Total winnings from eligible
+                    games.
+                  </li>
+                  <li>
+                    <strong
+                      >CLAPS reserves the right to credit the prizes in any
+                      Cryptocurrency</strong
+                    >
+                    equal to or the same value as the
+                    <strong>EUR prize</strong>, equal to or the same value as
+                    the <strong>EUR prize</strong>.
+                  </li>
+                  <li>
+                    <strong
+                      >CLAPS reserves the right to amend the promotion rules at
+                      any time.</strong
+                    >
+                  </li>
+                  <li>
+                    <strong
+                      >CLAPS reserves the right to disqualify any participant
+                      found to be breaking the terms of service.</strong
+                    >
+                  </li>
+                  <li>
+                    <strong>If you are found multi-accounting</strong>, none of
+                    your affiliated accounts
+                    <strong>will be eligible for the prize</strong> and
+                    <strong
+                      >will be banned from being able to participate in future
+                      promotions</strong
+                    >.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </section>
+    <script src="/js/script.js"></script>
+  </body>
+</html>

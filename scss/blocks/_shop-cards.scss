@@ -1,0 +1,52 @@
+.shop-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 900px;
+  width: 56%;
+  margin: 0 auto;
+  &__card {
+    position: relative;
+    margin-inline: 8px;
+    max-width: 280px;
+    max-height: 400px;
+    width: 33%;
+    height: auto;
+    min-width: 150px;
+    min-height: 214px;
+    &:nth-child(n-1) {
+      z-index: 3;
+    }
+    &:nth-child(n) {
+      z-index: 0;
+    }
+  }
+  &__cardImg {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .shop-cards {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .shop-cards {
+    flex-direction: column;
+    &__card {
+      margin-block: 16px;
+      width: 41vw;
+      min-width: 150px;
+      min-height: 214px;
+      &:nth-child(n-1) {
+        z-index: 3;
+      }
+      &:nth-child(n) {
+        z-index: 0;
+      }
+    }
+  }
+}

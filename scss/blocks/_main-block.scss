@@ -1,0 +1,41 @@
+.main-block {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+
+  background-position: center center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-image: -webkit-image-set(
+    url("/img/mainBg_upper_1920_1x.webp") 1x,
+    url("/img/mainBg_upper_1920_2x.webp") 2x,
+    url("/img/mainBg_upper_1920_3x.webp") 3x
+  );
+  background-image: image-set(url("/img/mainBg_upper_1920_1x.webp") 1x,
+    url("/img/mainBg_upper_1920_2x.webp") 2x,
+    url("/img/mainBg_upper_1920_3x.webp") 3x
+  );
+
+  &__wrapper {
+    position: relative;
+    z-index: 3;
+    padding: 4vw 24px 0;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .main-block {
+    min-height: 100vh;
+    background-image: -webkit-image-set(
+      url("/img/mainBg_upper_576_1x.webp") 1x,
+      url("/img/mainBg_upper_576_2x.webp") 2x,
+      url("/img/mainBg_upper_576_3x.webp") 3x
+    );
+    background-image: image-set(
+      url("/img/mainBg_upper_576_1x.webp") 1x,
+      url("/img/mainBg_upper_576_2x.webp") 2x,
+      url("/img/mainBg_upper_576_3x.webp") 3x
+    );
+  }
+}

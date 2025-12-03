@@ -1,0 +1,178 @@
+.shop {
+  display: flex;
+  flex-direction: column;
+  &__logoBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 560px;
+    width: 30vw;
+    margin: 0 auto;
+  }
+  &__logoImg {
+    display: inline-block;
+    width: 100%;
+    height: auto;
+  }
+  &__cards {
+    position: relative;
+    // margin-top: 116px;
+  }
+  &__decorImg {
+    position: absolute;
+    z-index: 2;
+    translate: 0 -50%;
+    &--left {
+      top: 56%;
+      left: 2%;
+      max-width: 464px;
+      width: 24vw;
+      height: auto;
+    }
+    &--right {
+      top: 80%;
+      right: 1.5%;
+      max-width: 568px;
+      width: 29vw;
+      height: auto;
+    }
+  }
+  &__actions {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &--top {
+      margin-bottom: 32px;
+    }
+  }
+  &__actionsTitle {
+    background-color: var(--accent5);
+    font-size: 24px;
+    font-weight: 600;
+    padding: 14px 44px;
+    border-radius: 8px;
+    text-transform: uppercase;
+  }
+  &__actionsBtn {
+    display: block;
+    text-transform: uppercase;
+    font-size: 18px;
+    background-color: var(--accent1);
+    color: var(--accent6);
+    font-weight: 700;
+    padding: 14px 50px;
+    margin-top: 32px;
+    margin-bottom: 13.8vw;
+    border-radius: 6px;
+    border: 1px solid var(--accent7);
+    transition: transform 0.3s ease;
+    &:hover {
+      transform: scale(1.05);
+    }
+    &:active {
+      transform: scale(1.1);
+    }
+  }
+}
+
+@media screen and (max-width: 1820px) {
+  .shop {
+    &__decorImg {
+      &--left {
+        left: 4%;
+        width: 20vw;
+      }
+      &--right {
+        right: 4%;
+        top: 60%;
+        width: 22vw;
+      }
+    }
+  }
+}
+@media screen and (max-width: 940px) {
+  .shop {
+    &__decorImg {
+      &--left {
+        left: -1%;
+      }
+      &--right {
+        right: -2%;
+      }
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .shop {
+    &__decorImg {
+      &--left {
+        display: none;
+      }
+      &--right {
+        display: none;
+      }
+    }
+  }
+}
+@media screen and (max-width: 576px) {
+  .shop {
+    &__logoBlock {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-width: 560px;
+      width: 312px;
+      margin: 0 auto;
+    }
+    &__cards {
+      position: relative;
+      // margin-top: 60px;
+    }
+    &__decorImg {
+      &--left {
+        display: block;
+        top: 32%;
+        left: -43%;
+        max-width: 464px;
+        width: 87vw;
+        transform: rotate(10deg);
+      }
+      &--right {
+        display: block;
+        top: 77%;
+        right: -50%;
+        max-width: 568px;
+        width: 87vw;
+        transform: rotate(-13deg);
+      }
+    }
+  }
+}
+@media screen and (max-width: 414px) {
+  .shop {
+    &__decorImg {
+      &--left {
+        left: -46%;
+      }
+      &--right {
+        right: -50%;
+      }
+    }
+    &__actionsTitle {
+      font-size: 16px;
+      font-weight: 700;
+      padding: 4px 22px;
+      border-radius: 8px;
+    }
+    &__actionsBtn {
+      display: block;
+      text-transform: uppercase;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 12px 64px;
+      margin-top: 32px;
+      margin-bottom: 60px;
+    }
+  }
+}
